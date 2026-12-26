@@ -1,0 +1,14 @@
+Metadata-Version: 2.4
+Name: execpath-ai-service
+Version: 1.0.0
+Summary: Internal FastAPI AI and RAG service for ExecPath workflow automation
+Requires-Python: >=3.11
+Requires-Dist: fastapi>=0.115.0
+Requires-Dist: uvicorn[standard]>=0.32.0
+Requires-Dist: pydantic>=2.9.0
+Requires-Dist: httpx>=0.27.0
+Provides-Extra: rag
+Requires-Dist: qdrant-client>=1.12.0; extra == "rag"
+Provides-Extra: dev
+Requires-Dist: pytest>=8.3.0; extra == "dev"
+Requires-Dist: ruff>=0.7.0; extra == "dev"

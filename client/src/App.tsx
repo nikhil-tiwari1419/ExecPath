@@ -1,122 +1,123 @@
-import { useState } from 'react'
-import heroImg from './assets/hero.png'
-import reactLogo from './assets/react.svg'
-import viteLogo from './assets/vite.svg'
-import './App.css'
+import React, { useEffect, useState } from 'react';
+import { BrowserRouter, Navigate, Route, Routes } from 'react-router-dom';
+import { QueryClient, QueryClientProvider, useQuery } from '@tanstack/react-query';
+import { api } from './services/api';
+import { useAppStore } from './stores/useAppStore';
+import { AppLayout } from './app/Layout';
+import { AuthPage } from './features/auth/AuthPage';
+import { DashboardPage } from './features/dashboard/DashboardPage';
+import { WorkflowsPage } from './features/workflows/WorkflowsPage';
+import { WorkflowEditorPage } from './features/workflow-editor/WorkflowEditorPage';
+import { ExecutionsPage } from './features/executions/ExecutionsPage';
+import { ExecutionDetailPage } from './features/executions/ExecutionDetailPage';
+import { IntegrationsPage } from './features/integrations/IntegrationsPage';
+import { CredentialsPage } from './features/credentials/CredentialsPage';
+import { AiAssistantPage } from './features/ai-assistant/AiAssistantPage';
+import { SettingsPage } from './features/settings/SettingsPage';
+import { ToastContainer } from './components/ui';
+import type { User, Workspace } from './types';
 
-function App() {
-  const [count, setCount] = useState(0)
+const queryClient = new QueryClient({
+  defaultOptions: {
+    queries: {
+      retry: 1,
+      staleTime: 10_000,
+      refetchOnWindowFocus: false,
+    },
+  },
+});
 
-  return (
-    <>
-      <section id="center">
-        <div className="hero">
-          <img src={heroImg} className="base" width="170" height="179" alt="" />
-          <img src={reactLogo} className="framework" alt="React logo" />
-          <img src={viteLogo} className="vite" alt="Vite logo" />
-        </div>
-        <div>
-          <h1>Get started</h1>
-          <p>
-            Edit <code>src/App.tsx</code> and save to test <code>HMR</code>
-          </p>
-        </div>
-        <button
-          type="button"
-          className="counter"
-          onClick={() => setCount((count) => count + 1)}
-        >
-          Count is {count}
-        </button>
-      </section>
+function ProtectedShell({ children }: { children: React.ReactNode }) {
+  const { user, setUser, setWorkspaces } = useAppStore();
+  const [checked, setChecked] = useState(Boolean(user));
 
-      <div className="ticks"></div>
+  useEffect(() => {
+    if (user) {
+      setChecked(true);
+      return;
+    }
+    api
+      .get<{ user: User }>('/users/me')
+      .then((res) => setUser(res.user))
+      .catch(() => setUser(null))
+      .finally(() => setChecked(true));
+  }, [user, setUser]);
 
-      <section id="next-steps">
-        <div id="docs">
-          <svg className="icon" role="presentation" aria-hidden="true">
-            <use href="/icons.svg#documentation-icon"></use>
-          </svg>
-          <h2>Documentation</h2>
-          <p>Your questions, answered</p>
-          <ul>
-            <li>
-              <a href="https://vite.dev/" target="_blank">
-                <img className="logo" src={viteLogo} alt="" />
-                Explore Vite
-              </a>
-            </li>
-            <li>
-              <a href="https://react.dev/" target="_blank">
-                <img className="button-icon" src={reactLogo} alt="" />
-                Learn more
-              </a>
-            </li>
-          </ul>
-        </div>
-        <div id="social">
-          <svg className="icon" role="presentation" aria-hidden="true">
-            <use href="/icons.svg#social-icon"></use>
-          </svg>
-          <h2>Connect with us</h2>
-          <p>Join the Vite community</p>
-          <ul>
-            <li>
-              <a href="https://github.com/vitejs/vite" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#github-icon"></use>
-                </svg>
-                GitHub
-              </a>
-            </li>
-            <li>
-              <a href="https://chat.vite.dev/" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#discord-icon"></use>
-                </svg>
-                Discord
-              </a>
-            </li>
-            <li>
-              <a href="https://x.com/vite_js" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#x-icon"></use>
-                </svg>
-                X.com
-              </a>
-            </li>
-            <li>
-              <a href="https://bsky.app/profile/vite.dev" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#bluesky-icon"></use>
-                </svg>
-                Bluesky
-              </a>
-            </li>
-          </ul>
-        </div>
-      </section>
+  const wsQuery = useQuery({
+    queryKey: ['workspaces'],
+    queryFn: () => api.get<{ workspaces: Workspace[] }>('/workspaces'),
+    enabled: Boolean(user),
+  });
 
-      <div className="ticks"></div>
-      <section id="spacer"></section>
-    </>
-  )
+  useEffect(() => {
+    if (wsQuery.data?.workspaces) {
+      setWorkspaces(wsQuery.data.workspaces);
+    }
+  }, [wsQuery.data?.workspaces, setWorkspaces]);
+
+  if (!checked) {
+    return (
+      <div className="h-screen flex items-center justify-center bg-[var(--bg-base)] text-xs text-[var(--text-muted)]">
+        Loading ExecPath...
+      </div>
+    );
+  }
+
+  if (!user) {
+    return <Navigate to="/login" replace />;
+  }
+
+  return <>{children}</>;
 }
 
-export default App
+export function App() {
+  const theme = useAppStore((s) => s.theme);
+
+  useEffect(() => {
+    document.documentElement.classList.toggle('dark', theme === 'dark');
+  }, [theme]);
+
+  return (
+    <QueryClientProvider client={queryClient}>
+      <BrowserRouter>
+        <Routes>
+          <Route path="/login" element={<AuthPage initialMode="login" />} />
+          <Route path="/register" element={<AuthPage initialMode="register" />} />
+
+          {/* Full-screen Visual Workflow Builder */}
+          <Route
+            path="/workflows/:workflowId"
+            element={
+              <ProtectedShell>
+                <WorkflowEditorPage />
+              </ProtectedShell>
+            }
+          />
+
+          {/* Sidebar Workbench Layout */}
+          <Route
+            element={
+              <ProtectedShell>
+                <AppLayout />
+              </ProtectedShell>
+            }
+          >
+            <Route path="/dashboard" element={<DashboardPage />} />
+            <Route path="/workflows" element={<WorkflowsPage />} />
+            <Route path="/executions" element={<ExecutionsPage />} />
+            <Route path="/executions/:executionId" element={<ExecutionDetailPage />} />
+            <Route path="/ai-assistant" element={<AiAssistantPage />} />
+            <Route path="/integrations" element={<IntegrationsPage />} />
+            <Route path="/credentials" element={<CredentialsPage />} />
+            <Route path="/settings" element={<SettingsPage />} />
+          </Route>
+
+          <Route path="*" element={<Navigate to="/dashboard" replace />} />
+        </Routes>
+        <ToastContainer />
+      </BrowserRouter>
+    </QueryClientProvider>
+  );
+}
+
+export default App;

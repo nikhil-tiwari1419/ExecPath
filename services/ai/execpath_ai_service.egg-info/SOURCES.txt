@@ -1,0 +1,8 @@
+pyproject.toml
+app/main.py
+app/rag/knowledge_base.py
+execpath_ai_service.egg-info/PKG-INFO
+execpath_ai_service.egg-info/SOURCES.txt
+execpath_ai_service.egg-info/dependency_links.txt
+execpath_ai_service.egg-info/requires.txt
+execpath_ai_service.egg-info/top_level.txt
