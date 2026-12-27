@@ -1,0 +1,722 @@
+{
+    "extension": "linecounter",
+    "version": "0.2.7",
+    "workspace": "c:\\Users\\Nikhil tiwari\\Desktop\\ExecPath",
+    "linecount": [
+        {
+            "version": "0.2.7",
+            "counttime": "2026-12-26 22:23:33",
+            "filesum": 105,
+            "codesum": 20145,
+            "commentsum": 206,
+            "blanksum": 3112,
+            "statistics": {
+                ".md": {
+                    "code": 1884,
+                    "comment": 18,
+                    "blank": 477
+                },
+                ".yml": {
+                    "code": 76,
+                    "comment": 8,
+                    "blank": 6
+                },
+                ".json": {
+                    "code": 143,
+                    "comment": 4,
+                    "blank": 4
+                },
+                "": {
+                    "code": 106,
+                    "comment": 24,
+                    "blank": 20
+                },
+                ".js": {
+                    "code": 5799,
+                    "comment": 116,
+                    "blank": 528
+                },
+                ".toml": {
+                    "code": 17,
+                    "comment": 0,
+                    "blank": 2
+                },
+                ".ts": {
+                    "code": 686,
+                    "comment": 5,
+                    "blank": 64
+                },
+                ".txt": {
+                    "code": 18,
+                    "comment": 0,
+                    "blank": 3
+                },
+                ".tsx": {
+                    "code": 4359,
+                    "comment": 13,
+                    "blank": 233
+                },
+                ".html": {
+                    "code": 37,
+                    "comment": 0,
+                    "blank": 0
+                },
+                ".css": {
+                    "code": 261,
+                    "comment": 3,
+                    "blank": 32
+                },
+                ".py": {
+                    "code": 492,
+                    "comment": 0,
+                    "blank": 64
+                },
+                ".yaml": {
+                    "code": 6215,
+                    "comment": 15,
+                    "blank": 1679
+                },
+                ".svg": {
+                    "code": 52,
+                    "comment": 0,
+                    "blank": 0
+                }
+            },
+            "filelist": [
+                {
+                    "blank": 8,
+                    "code": 33,
+                    "comment": 5,
+                    "filename": ".env"
+                },
+                {
+                    "blank": 3,
+                    "code": 11,
+                    "comment": 0,
+                    "filename": ".gitignore"
+                },
+                {
+                    "blank": 3,
+                    "code": 18,
+                    "comment": 9,
+                    "filename": "client\\.gitignore"
+                },
+                {
+                    "blank": 0,
+                    "code": 9,
+                    "comment": 2,
+                    "filename": "client\\dist\\assets\\index-B93L0OqF.js"
+                },
+                {
+                    "blank": 0,
+                    "code": 1,
+                    "comment": 1,
+                    "filename": "client\\dist\\assets\\index-C5TfYPzS.css"
+                },
+                {
+                    "blank": 0,
+                    "code": 1,
+                    "comment": 0,
+                    "filename": "client\\dist\\favicon.svg"
+                },
+                {
+                    "blank": 0,
+                    "code": 24,
+                    "comment": 0,
+                    "filename": "client\\dist\\icons.svg"
+                },
+                {
+                    "blank": 0,
+                    "code": 19,
+                    "comment": 0,
+                    "filename": "client\\dist\\index.html"
+                },
+                {
+                    "blank": 1,
+                    "code": 21,
+                    "comment": 0,
+                    "filename": "client\\eslint.config.js"
+                },
+                {
+                    "blank": 0,
+                    "code": 18,
+                    "comment": 0,
+                    "filename": "client\\index.html"
+                },
+                {
+                    "blank": 0,
+                    "code": 49,
+                    "comment": 0,
+                    "filename": "client\\package.json"
+                },
+                {
+                    "blank": 663,
+                    "code": 2690,
+                    "comment": 7,
+                    "filename": "client\\pnpm-lock.yaml"
+                },
+                {
+                    "blank": 0,
+                    "code": 1,
+                    "comment": 0,
+                    "filename": "client\\public\\favicon.svg"
+                },
+                {
+                    "blank": 0,
+                    "code": 24,
+                    "comment": 0,
+                    "filename": "client\\public\\icons.svg"
+                },
+                {
+                    "blank": 15,
+                    "code": 49,
+                    "comment": 15,
+                    "filename": "client\\README.md"
+                },
+                {
+                    "blank": 26,
+                    "code": 158,
+                    "comment": 0,
+                    "filename": "client\\src\\App.css"
+                },
+                {
+                    "blank": 15,
+                    "code": 108,
+                    "comment": 0,
+                    "filename": "client\\src\\App.tsx"
+                },
+                {
+                    "blank": 15,
+                    "code": 279,
+                    "comment": 1,
+                    "filename": "client\\src\\app\\Layout.tsx"
+                },
+                {
+                    "filename": "client\\src\\assets\\hero.png",
+                    "isbinaryfile": true,
+                    "blank": 0,
+                    "code": 0,
+                    "comment": 0
+                },
+                {
+                    "blank": 0,
+                    "code": 1,
+                    "comment": 0,
+                    "filename": "client\\src\\assets\\react.svg"
+                },
+                {
+                    "blank": 0,
+                    "code": 1,
+                    "comment": 0,
+                    "filename": "client\\src\\assets\\vite.svg"
+                },
+                {
+                    "blank": 10,
+                    "code": 326,
+                    "comment": 0,
+                    "filename": "client\\src\\components\\ui\\index.tsx"
+                },
+                {
+                    "blank": 13,
+                    "code": 246,
+                    "comment": 0,
+                    "filename": "client\\src\\features\\ai-assistant\\AiAssistantPage.tsx"
+                },
+                {
+                    "blank": 10,
+                    "code": 189,
+                    "comment": 0,
+                    "filename": "client\\src\\features\\auth\\AuthPage.tsx"
+                },
+                {
+                    "blank": 13,
+                    "code": 234,
+                    "comment": 0,
+                    "filename": "client\\src\\features\\credentials\\CredentialsPage.tsx"
+                },
+                {
+                    "blank": 11,
+                    "code": 285,
+                    "comment": 0,
+                    "filename": "client\\src\\features\\dashboard\\DashboardPage.tsx"
+                },
+                {
+                    "blank": 19,
+                    "code": 304,
+                    "comment": 0,
+                    "filename": "client\\src\\features\\executions\\ExecutionDetailPage.tsx"
+                },
+                {
+                    "blank": 8,
+                    "code": 138,
+                    "comment": 1,
+                    "filename": "client\\src\\features\\executions\\ExecutionsPage.tsx"
+                },
+                {
+                    "blank": 9,
+                    "code": 128,
+                    "comment": 0,
+                    "filename": "client\\src\\features\\integrations\\IntegrationsPage.tsx"
+                },
+                {
+                    "blank": 15,
+                    "code": 222,
+                    "comment": 0,
+                    "filename": "client\\src\\features\\settings\\SettingsPage.tsx"
+                },
+                {
+                    "blank": 16,
+                    "code": 362,
+                    "comment": 0,
+                    "filename": "client\\src\\features\\workflow-editor\\NodeConfigPanel.tsx"
+                },
+                {
+                    "blank": 52,
+                    "code": 907,
+                    "comment": 11,
+                    "filename": "client\\src\\features\\workflow-editor\\WorkflowEditorPage.tsx"
+                },
+                {
+                    "blank": 9,
+                    "code": 156,
+                    "comment": 0,
+                    "filename": "client\\src\\features\\workflow-editor\\WorkflowNodeCard.tsx"
+                },
+                {
+                    "blank": 17,
+                    "code": 466,
+                    "comment": 0,
+                    "filename": "client\\src\\features\\workflows\\WorkflowsPage.tsx"
+                },
+                {
+                    "blank": 6,
+                    "code": 102,
+                    "comment": 2,
+                    "filename": "client\\src\\index.css"
+                },
+                {
+                    "blank": 5,
+                    "code": 67,
+                    "comment": 0,
+                    "filename": "client\\src\\lib\\utils.ts"
+                },
+                {
+                    "blank": 1,
+                    "code": 9,
+                    "comment": 0,
+                    "filename": "client\\src\\main.tsx"
+                },
+                {
+                    "blank": 12,
+                    "code": 78,
+                    "comment": 2,
+                    "filename": "client\\src\\services\\api.ts"
+                },
+                {
+                    "blank": 4,
+                    "code": 28,
+                    "comment": 0,
+                    "filename": "client\\src\\services\\socket.ts"
+                },
+                {
+                    "blank": 6,
+                    "code": 79,
+                    "comment": 3,
+                    "filename": "client\\src\\stores\\useAppStore.ts"
+                },
+                {
+                    "blank": 16,
+                    "code": 169,
+                    "comment": 0,
+                    "filename": "client\\src\\stores\\useEditorStore.ts"
+                },
+                {
+                    "blank": 20,
+                    "code": 241,
+                    "comment": 0,
+                    "filename": "client\\src\\types\\index.ts"
+                },
+                {
+                    "blank": 2,
+                    "code": 22,
+                    "comment": 2,
+                    "filename": "client\\tsconfig.app.json"
+                },
+                {
+                    "blank": 0,
+                    "code": 7,
+                    "comment": 0,
+                    "filename": "client\\tsconfig.json"
+                },
+                {
+                    "blank": 2,
+                    "code": 19,
+                    "comment": 2,
+                    "filename": "client\\tsconfig.node.json"
+                },
+                {
+                    "blank": 1,
+                    "code": 24,
+                    "comment": 0,
+                    "filename": "client\\vite.config.ts"
+                },
+                {
+                    "blank": 6,
+                    "code": 76,
+                    "comment": 8,
+                    "filename": "docker-compose.yml"
+                },
+                {
+                    "blank": 36,
+                    "code": 114,
+                    "comment": 0,
+                    "filename": "docs\\PRD.md"
+                },
+                {
+                    "blank": 199,
+                    "code": 847,
+                    "comment": 0,
+                    "filename": "docs\\requirement.md"
+                },
+                {
+                    "blank": 211,
+                    "code": 798,
+                    "comment": 0,
+                    "filename": "docs\\TRD.md"
+                },
+                {
+                    "blank": 16,
+                    "code": 76,
+                    "comment": 3,
+                    "filename": "README.md"
+                },
+                {
+                    "blank": 0,
+                    "code": 2,
+                    "comment": 1,
+                    "filename": "server\\.env"
+                },
+                {
+                    "blank": 6,
+                    "code": 21,
+                    "comment": 9,
+                    "filename": "server\\.gitignore"
+                },
+                {
+                    "blank": 15,
+                    "code": 60,
+                    "comment": 2,
+                    "filename": "server\\config\\config.js"
+                },
+                {
+                    "blank": 3,
+                    "code": 22,
+                    "comment": 0,
+                    "filename": "server\\config\\db.js"
+                },
+                {
+                    "blank": 7,
+                    "code": 31,
+                    "comment": 1,
+                    "filename": "server\\config\\zod.js"
+                },
+                {
+                    "blank": 7,
+                    "code": 42,
+                    "comment": 1,
+                    "filename": "server\\controller\\userAuth.controller.js"
+                },
+                {
+                    "blank": 44,
+                    "code": 368,
+                    "comment": 10,
+                    "filename": "server\\engine\\executor.js"
+                },
+                {
+                    "blank": 9,
+                    "code": 115,
+                    "comment": 12,
+                    "filename": "server\\engine\\expression.js"
+                },
+                {
+                    "blank": 24,
+                    "code": 244,
+                    "comment": 12,
+                    "filename": "server\\engine\\graphValidator.js"
+                },
+                {
+                    "blank": 53,
+                    "code": 479,
+                    "comment": 9,
+                    "filename": "server\\engine\\nodeExecutors.js"
+                },
+                {
+                    "blank": 4,
+                    "code": 478,
+                    "comment": 5,
+                    "filename": "server\\engine\\nodeRegistry.js"
+                },
+                {
+                    "blank": 6,
+                    "code": 51,
+                    "comment": 5,
+                    "filename": "server\\engine\\planner.js"
+                },
+                {
+                    "blank": 7,
+                    "code": 37,
+                    "comment": 1,
+                    "filename": "server\\index.js"
+                },
+                {
+                    "blank": 22,
+                    "code": 143,
+                    "comment": 1,
+                    "filename": "server\\middleware\\auth.js"
+                },
+                {
+                    "blank": 1,
+                    "code": 12,
+                    "comment": 0,
+                    "filename": "server\\middlewares\\TryCatch.js"
+                },
+                {
+                    "blank": 6,
+                    "code": 203,
+                    "comment": 0,
+                    "filename": "server\\models\\execution.model.js"
+                },
+                {
+                    "blank": 10,
+                    "code": 240,
+                    "comment": 2,
+                    "filename": "server\\models\\integration.model.js"
+                },
+                {
+                    "blank": 3,
+                    "code": 75,
+                    "comment": 0,
+                    "filename": "server\\models\\user.model.js"
+                },
+                {
+                    "blank": 6,
+                    "code": 148,
+                    "comment": 1,
+                    "filename": "server\\models\\workflow.model.js"
+                },
+                {
+                    "blank": 5,
+                    "code": 82,
+                    "comment": 0,
+                    "filename": "server\\models\\workspace.model.js"
+                },
+                {
+                    "blank": 0,
+                    "code": 46,
+                    "comment": 0,
+                    "filename": "server\\package.json"
+                },
+                {
+                    "blank": 1016,
+                    "code": 3522,
+                    "comment": 8,
+                    "filename": "server\\pnpm-lock.yaml"
+                },
+                {
+                    "blank": 0,
+                    "code": 3,
+                    "comment": 0,
+                    "filename": "server\\pnpm-workspace.yaml"
+                },
+                {
+                    "blank": 13,
+                    "code": 166,
+                    "comment": 1,
+                    "filename": "server\\queues\\executionQueue.js"
+                },
+                {
+                    "blank": 8,
+                    "code": 63,
+                    "comment": 0,
+                    "filename": "server\\routes\\ai.routes.js"
+                },
+                {
+                    "blank": 13,
+                    "code": 111,
+                    "comment": 2,
+                    "filename": "server\\routes\\auth.routes.js"
+                },
+                {
+                    "blank": 21,
+                    "code": 200,
+                    "comment": 5,
+                    "filename": "server\\routes\\execution.routes.js"
+                },
+                {
+                    "blank": 31,
+                    "code": 286,
+                    "comment": 1,
+                    "filename": "server\\routes\\integration.routes.js"
+                },
+                {
+                    "blank": 4,
+                    "code": 40,
+                    "comment": 0,
+                    "filename": "server\\routes\\openapi.routes.js"
+                },
+                {
+                    "blank": 1,
+                    "code": 5,
+                    "comment": 0,
+                    "filename": "server\\routes\\user.routes.js"
+                },
+                {
+                    "blank": 11,
+                    "code": 76,
+                    "comment": 2,
+                    "filename": "server\\routes\\webhook.routes.js"
+                },
+                {
+                    "blank": 55,
+                    "code": 516,
+                    "comment": 15,
+                    "filename": "server\\routes\\workflow.routes.js"
+                },
+                {
+                    "blank": 36,
+                    "code": 420,
+                    "comment": 1,
+                    "filename": "server\\routes\\workspace.routes.js"
+                },
+                {
+                    "blank": 25,
+                    "code": 346,
+                    "comment": 13,
+                    "filename": "server\\services\\aiProxy.js"
+                },
+                {
+                    "blank": 12,
+                    "code": 109,
+                    "comment": 0,
+                    "filename": "server\\sockets\\socket.js"
+                },
+                {
+                    "blank": 9,
+                    "code": 67,
+                    "comment": 3,
+                    "filename": "server\\src\\app.js"
+                },
+                {
+                    "blank": 15,
+                    "code": 187,
+                    "comment": 0,
+                    "filename": "server\\tests\\engine.test.js"
+                },
+                {
+                    "blank": 14,
+                    "code": 109,
+                    "comment": 0,
+                    "filename": "server\\utils\\crypto.js"
+                },
+                {
+                    "blank": 1,
+                    "code": 30,
+                    "comment": 0,
+                    "filename": "server\\utils\\errors.js"
+                },
+                {
+                    "blank": 3,
+                    "code": 37,
+                    "comment": 0,
+                    "filename": "server\\utils\\logger.js"
+                },
+                {
+                    "blank": 5,
+                    "code": 64,
+                    "comment": 0,
+                    "filename": "server\\utils\\permissions.js"
+                },
+                {
+                    "blank": 14,
+                    "code": 86,
+                    "comment": 9,
+                    "filename": "server\\utils\\ssrf.js"
+                },
+                {
+                    "blank": 4,
+                    "code": 21,
+                    "comment": 0,
+                    "filename": "server\\worker.js"
+                },
+                {
+                    "filename": "services\\ai\\app\\__pycache__\\main.cpython-313.pyc",
+                    "isbinaryfile": true,
+                    "blank": 0,
+                    "code": 0,
+                    "comment": 0
+                },
+                {
+                    "blank": 50,
+                    "code": 344,
+                    "comment": 0,
+                    "filename": "services\\ai\\app\\main.py"
+                },
+                {
+                    "filename": "services\\ai\\app\\rag\\__pycache__\\knowledge_base.cpython-313.pyc",
+                    "isbinaryfile": true,
+                    "blank": 0,
+                    "code": 0,
+                    "comment": 0
+                },
+                {
+                    "blank": 14,
+                    "code": 148,
+                    "comment": 0,
+                    "filename": "services\\ai\\app\\rag\\knowledge_base.py"
+                },
+                {
+                    "blank": 0,
+                    "code": 7,
+                    "comment": 0,
+                    "filename": "services\\ai\\Dockerfile"
+                },
+                {
+                    "blank": 1,
+                    "code": 0,
+                    "comment": 0,
+                    "filename": "services\\ai\\execpath_ai_service.egg-info\\dependency_links.txt"
+                },
+                {
+                    "blank": 0,
+                    "code": 14,
+                    "comment": 0,
+                    "filename": "services\\ai\\execpath_ai_service.egg-info\\PKG-INFO"
+                },
+                {
+                    "blank": 2,
+                    "code": 9,
+                    "comment": 0,
+                    "filename": "services\\ai\\execpath_ai_service.egg-info\\requires.txt"
+                },
+                {
+                    "blank": 0,
+                    "code": 8,
+                    "comment": 0,
+                    "filename": "services\\ai\\execpath_ai_service.egg-info\\SOURCES.txt"
+                },
+                {
+                    "blank": 0,
+                    "code": 1,
+                    "comment": 0,
+                    "filename": "services\\ai\\execpath_ai_service.egg-info\\top_level.txt"
+                },
+                {
+                    "blank": 2,
+                    "code": 17,
+                    "comment": 0,
+                    "filename": "services\\ai\\pyproject.toml"
+                }
+            ]
+        }
+    ]
+}
