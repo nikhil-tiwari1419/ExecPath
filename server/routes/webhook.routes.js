@@ -1,4 +1,4 @@
-import { Router } from 'express';
+import express, { Router } from 'express';
 import rateLimit from 'express-rate-limit';
 import { WorkflowModel } from '../models/workflow.model.js';
 import { ExecutionModel } from '../models/execution.model.js';
