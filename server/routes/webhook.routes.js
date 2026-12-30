@@ -18,6 +18,18 @@ const webhookLimiter = rateLimit({
   message: { error: { code: 'RATE_LIMITED', message: 'Webhook rate limit exceeded.', details: [] } },
 });
 
+
+router.get('/webhooks/:webhookId/trigger', webhookLimiter, (req, res) => {
+  const q = new URL(req.originalUrl, 'http://localhost').searchParams;
+  const token = process.env.META_VERIFY_TOKEN;
+  if (token && q.get('hub.mode') === 'subscribe' && q.get('hub.verify_token') === token) {
+    return res.status(200).type('text/plain').send(q.get('hub.challenge'));
+  }
+  return res.sendStatus(403);
+});
+
+
+
 router.post(
   '/webhooks/:webhookId/trigger',
   webhookLimiter,
