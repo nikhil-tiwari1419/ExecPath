@@ -33,6 +33,7 @@ router.get('/webhooks/:webhookId/trigger', webhookLimiter, (req, res) => {
 router.post(
   '/webhooks/:webhookId/trigger',
   webhookLimiter,
+  express.urlencoded({ extended: false }),
   asyncHandler(async (req, res) => {
     const rawLength = Number(req.headers['content-length'] || 0);
     if (rawLength > config.MAX_WEBHOOK_PAYLOAD_BYTES) {
